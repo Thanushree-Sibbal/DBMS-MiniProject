@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+
+body {
+    font-family: "Lora", serif;
+    background:#f9f7f3;
+    html {
+  font-size: 100%; /* equals 16px on most browsers */
+}
+
+@media (max-width: 768px) {
+  html {
+    font-size: 90%; /* smaller devices */
+  }
+}
+
+   
+}
+
